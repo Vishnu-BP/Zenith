@@ -1,0 +1,56 @@
+{
+  "expo": {
+    "name": "ZENITH",
+    "slug": "zenith",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/Zenith logo.jpg",
+    "scheme": "zenith",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.zenith.app"
+    },
+    "android": {
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#6B46C1",
+        "foregroundImage": "./assets/images/android-icon-foreground.png",
+        "backgroundImage": "./assets/images/android-icon-background.png",
+        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "package": "com.zenith.app"
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/Zenith logo.jpg"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/Zenith logo.jpg",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#6B46C1",
+          "dark": {
+            "backgroundColor": "#0F0F1A"
+          }
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "a6f8aa4f-a70c-429d-bd16-187e1c0e34f8"
+      }
+    }
+  }
+}
